@@ -1,7 +1,7 @@
 package dsa_practice;
 import java.util.*;
 
-public class day1_arraysandarrayslist {
+public class arraysandarrayslist {
     public static void main(String[] args) {
         int [] arr=new int[5];
         Scanner sc=new Scanner(System.in);

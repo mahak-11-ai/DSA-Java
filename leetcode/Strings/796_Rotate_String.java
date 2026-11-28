@@ -1,4 +1,4 @@
-```java
+
 /*
 Problem: 796. Rotate String
 
